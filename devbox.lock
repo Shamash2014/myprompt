@@ -1,9 +1,37 @@
 {
   "lockfile_version": "1",
   "packages": {
+    "glibcLocales@latest": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#glibcLocales",
+      "source": "devbox-search",
+      "version": "2.44-57",
+      "systems": {
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/pbgiqbswqbvil4d6ywj74cxnndzb48ca-glibc-locales-2.44-57",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/pbgiqbswqbvil4d6ywj74cxnndzb48ca-glibc-locales-2.44-57"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/rr187hlabvpgqfvq1q90c76w0di1zhzl-glibc-locales-2.44-57",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/rr187hlabvpgqfvq1q90c76w0di1zhzl-glibc-locales-2.44-57"
+        }
+      }
+    },
     "poetry@latest": {
       "last_modified": "2023-11-23T16:10:41Z",
-      "plugin_version": "0.0.4",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/e8b0430bc4c4235607ae102010dec2ba32e8c0ca#poetry",
       "source": "devbox-search",
       "version": "1.7.0",
@@ -45,7 +73,7 @@
     },
     "python3@latest": {
       "last_modified": "2023-11-17T14:14:56Z",
-      "plugin_version": "0.0.3",
+      "plugin_version": "0.0.5",
       "resolved": "github:NixOS/nixpkgs/a71323f68d4377d12c04a5410e214495ec598d4c#python3",
       "source": "devbox-search",
       "version": "3.11.6",
@@ -64,24 +92,54 @@
         }
       }
     },
-    "ruby@3.2.2": {
-      "last_modified": "2023-11-17T14:14:56Z",
+    "ruby@3.4.13": {
+      "last_modified": "2026-11-28T20:25:06Z",
       "plugin_version": "0.0.2",
-      "resolved": "github:NixOS/nixpkgs/a71323f68d4377d12c04a5410e214495ec598d4c#ruby_3_2",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#ruby",
       "source": "devbox-search",
-      "version": "3.2.2",
+      "version": "3.4.13",
       "systems": {
         "aarch64-darwin": {
-          "store_path": "/nix/store/hff15k475cbvi9kx350g8ha2ayqycmss-ruby-3.2.2"
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/cxc3w06s0rqby3645xhmw1arx58mdmhl-ruby-3.4.13",
+              "default": true
+            },
+            {
+              "name": "devdoc",
+              "path": "/nix/store/cyrvgqjgchrrx1rpd3znif8vn8gw714g-ruby-3.4.13-devdoc"
+            }
+          ],
+          "store_path": "/nix/store/cxc3w06s0rqby3645xhmw1arx58mdmhl-ruby-3.4.13"
         },
         "aarch64-linux": {
-          "store_path": "/nix/store/2cjnl2sxyd2kr1lnwswfcim2p98wzill-ruby-3.2.2"
-        },
-        "x86_64-darwin": {
-          "store_path": "/nix/store/v7adxlgsgyas0zwirfssh2pyi9icfpk5-ruby-3.2.2"
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wgixr3yz98zkiz7zdskq6wh8mcyh57nm-ruby-3.4.13",
+              "default": true
+            },
+            {
+              "name": "devdoc",
+              "path": "/nix/store/ypmicb3xv2fwc5j2brvv04gas9arlzmm-ruby-3.4.13-devdoc"
+            }
+          ],
+          "store_path": "/nix/store/wgixr3yz98zkiz7zdskq6wh8mcyh57nm-ruby-3.4.13"
         },
         "x86_64-linux": {
-          "store_path": "/nix/store/cym9m41909x2fihq7xrzv5vivjjf60gj-ruby-3.2.2"
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/6s7b1qc06dp68hr717qx46vbbxbcsc4y-ruby-3.4.13",
+              "default": true
+            },
+            {
+              "name": "devdoc",
+              "path": "/nix/store/c9nyk390syq9cyb9cnf5lxkwpmp9qjxp-ruby-3.4.13-devdoc"
+            }
+          ],
+          "store_path": "/nix/store/6s7b1qc06dp68hr717qx46vbbxbcsc4y-ruby-3.4.13"
         }
       }
     }
